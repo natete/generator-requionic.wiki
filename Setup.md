@@ -7,15 +7,20 @@ Installation of technologies pre-required for setting.
 
 ![](https://cdn2.iconfinder.com/data/icons/nodejs-1/128/nodejs-128.png)
 ### NodeJS - NPM
-```
-$ curl -sL https://deb.nodesource.com/setup_4.x | sudo -E bash -
-$ sudo apt-get install -y nodejs
-```
+
+[Installation](https://github.com/nodejs/node-v0.x-archive/wiki/installing-node.js-via-package-manager) guide via package manager
+
 
 ![![](https://pbs.twimg.com/profile_images/3536632979/66db62603f426a8fc6664081811be6d4_normal.png)](https://pbs.twimg.com/profile_images/3536632979/66db62603f426a8fc6664081811be6d4_normal.png)
 ### Bower
 ```
 $ sudo npm install -g bower
+```
+
+![![](http://pixxstudios.com/wp-content/uploads/2015/03/gulp-mygulpfile_s.png)](http://pixxstudios.com/wp-content/uploads/2015/03/gulp-mygulpfile_s.png)
+### Gulp
+```
+$ sudo npm install -g gulp
 ```
 
 ![![](http://xyglo.com/wp-content/uploads/2015/08/cordova-ng-ionic.png)](http://xyglo.com/wp-content/uploads/2015/08/cordova-ng-ionic.png)
