@@ -2,7 +2,7 @@ Welcome to the generator-reqionic wiki!
 ========================
 
 
-* * *
+* * 
 # Installation Guide (Reqionic Generator project contributor)
 Installation of technologies pre-required for setting.
 
