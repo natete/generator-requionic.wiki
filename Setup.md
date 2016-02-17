@@ -55,7 +55,7 @@ check Reqionic availibility.
 
 Type command:
 ```
-$ yo reqionic _yourApplicationName_
+$ yo reqionic YourApplicationName
 
 ```
 
