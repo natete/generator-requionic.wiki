@@ -25,7 +25,7 @@ So your system must be prepared for get Reqionic code:
 $ git clone git@github.com:natete/generator-reqionic.git
 $ cd generator-reqionic
 $ npm install
-$ npm link
+$ sudo npm link
 ```
 Generator's dev lib dependencies should be installed and with _link_ you will be able to run locally your **Reqionic** code's new features.
 
