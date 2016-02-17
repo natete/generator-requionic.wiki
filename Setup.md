@@ -41,7 +41,7 @@ $ sudo npm install -g ionic cordova yo
 Then install in yout system Reqionic generator:
 
 ```
-$ sudo npm install -g denerator-reqionic
+$ sudo npm install -g generator-reqionic
 ```
 
 Whit it generator should be installed and ready to be used, type:
