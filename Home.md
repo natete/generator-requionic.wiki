@@ -5,3 +5,12 @@ Reqionic is a Yeoman scafolding generator to buils hibrid applications based in 
 Saving time and cleaning style is the main advantage of require. With just a few commands will be ready as a developer starting a new application effortlessly with Ionic.
 
 
+
+###  [Generator developer's Guide](https://github.com/natete/generator-reqionic/wiki/Reqionic-Development-Setup)
+### [https://github.com/natete/generator-reqionic/wiki/Hybrid-mobile-application-Setup](Application developer's Guide)
+
+
+# Miscelaneas
+
+* Angular style guide [guide](https://github.com/johnpapa/angular-styleguide)
+* Ionic Framework [Tutorial](https://thinkster.io/ionic-framework-tutorial)
