@@ -46,7 +46,13 @@ $ yo reqionic:module YourModuleName
 
 ```
 
+## Add a new view
 
+Into your application **folder root** type command:
+```
+$ yo reqionic:view
+
+```
 
   
   
