@@ -6,8 +6,8 @@ Saving time and cleaning style is the main advantage of require. With just a few
 
 
 
-###  [Generator developer's Guide](https://github.com/natete/generator-reqionic/wiki/Application-developer's-Guide)
-### [Application developer's Guide](https://github.com/natete/generator-reqionic/wiki/Hybrid-mobile-application-Setup)
+###  [Generator developer's Guide](https://github.com/natete/generator-reqionic/wiki/Generator-developer's-Guide)
+### [Application developer's Guide](https://github.com/natete/generator-reqionic/wiki/Application-developer's-Guide)
 
 
 # Miscelaneas
