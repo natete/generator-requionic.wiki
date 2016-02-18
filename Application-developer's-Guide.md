@@ -42,7 +42,7 @@ A browser window will be opened.
 
 Into your application **folder root** type command:
 ```
-$ yo reqionic:module
+$ yo reqionic:module YourModuleName
 
 ```
 
