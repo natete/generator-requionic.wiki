@@ -28,6 +28,13 @@ $ yo reqionic YourApplicationName
 
 ```
 
+## Add a new module
+
+Into your application **folder root** type command:
+```
+$ yo reqionic:module
+
+```
 #First steps
 
 At this pount your application base code is ready to star new develpment. 
