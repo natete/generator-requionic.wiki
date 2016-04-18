@@ -1,4 +1,4 @@
-![![](https://github.com/natete/generator-reqionic/wiki)](https://github.com/natete/generator-reqionic/blob/master/resources/logo_small.png) 
+![![](https://github.com/natete/generator-requionic/wiki)](https://github.com/natete/generator-requionic/blob/master/resources/logo_small.png) 
 # **WIKI**
 
 Reqionic is a Yeoman scafolding generator to build hibrid applications based in Ionic framework and following Jhon's Papa style guide for AngularJS project. 
@@ -6,8 +6,8 @@ Saving time and cleaning style is the main advantage of require. With just a few
 
 
 ###  [All generators list](https://github.com/natete/generator-requionic/wiki/Generators)
-###  [Generator developer's Guide](https://github.com/natete/generator-reqionic/wiki/Generator-developer's-Guide)
-### [Application developer's Guide](https://github.com/natete/generator-reqionic/wiki/Application-developer's-Guide)
+###  [Generator developer's Guide](https://github.com/natete/generator-requionic/wiki/Generator-developer's-Guide)
+### [Application developer's Guide](https://github.com/natete/generator-requionic/wiki/Application-developer's-Guide)
 
 
 # Miscelaneas
