@@ -1,5 +1,5 @@
 * * *
-# Installation Guide (Reqionic Generator project contributor)
+# Installation Guide (Requionic Generator project contributor)
 Installation of technologies pre-required for setting.
 
 ![](https://cdn2.iconfinder.com/data/icons/nodejs-1/128/nodejs-128.png)
@@ -20,11 +20,11 @@ $ sudo npm install -g bower
 $ sudo npm install -g gulp
 ```
 
-So your system must be prepared for get Reqionic code:
+So your system must be prepared for get Requionic code:
 ```
-$ git clone git@github.com:natete/generator-reqionic.git
-$ cd generator-reqionic
+$ git clone git@github.com:natete/generator-requionic.git
+$ cd generator-requionic
 $ npm install
 $ sudo npm link
 ```
-Generator's dev lib dependencies should be installed and with _link_ you will be able to run locally your **Reqionic** code's new features.
+Generator's dev lib dependencies should be installed and with _link_ you will be able to run locally your **Requionic** code's new features.
