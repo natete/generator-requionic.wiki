@@ -1,5 +1,5 @@
 
-# Start up Guide (Reqionic Generator developer's new Hybrid mobile application)
+# Start up Guide (Requionic Generator developer's new Hybrid mobile application)
 
 ![![](http://xyglo.com/wp-content/uploads/2015/08/cordova-ng-ionic.png)](http://xyglo.com/wp-content/uploads/2015/08/cordova-ng-ionic.png)
 
