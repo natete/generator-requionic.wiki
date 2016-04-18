@@ -7,24 +7,24 @@
 ```
 $ sudo npm install -g ionic cordova yo
 ```
-Then install in yout system Reqionic generator:
+Then install in yout system Requionic generator:
 
 ```
-$ sudo npm install -g generator-reqionic
+$ sudo npm install -g generator-requionic
 ```
 
-Whit it generator should be installed and ready to be used, type:
+Whith this the the generator should be installed and ready to be used, type:
 ```
 $ yo
 ```
-check Reqionic availibility.
+check Requionic availibility.
 
 
 ## Start a new application. (Let's do a magic trick!)
 
 Type command:
 ```
-$ yo reqionic YourApplicationName
+$ yo requionic YourApplicationName
 
 ```
 
@@ -42,7 +42,7 @@ A browser window will be opened.
 
 Into your application **folder root** type command:
 ```
-$ yo reqionic:module YourModuleName
+$ yo requionic:module YourModuleName
 
 ```
 
@@ -50,7 +50,7 @@ $ yo reqionic:module YourModuleName
 
 Into your application **folder root** type command:
 ```
-$ yo reqionic:view
+$ yo requionic:view
 
 ```
 
